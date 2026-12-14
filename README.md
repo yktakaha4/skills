@@ -20,6 +20,7 @@ skills/
 | Skill | 用途 |
 | --- | --- |
 | `capy-update-skills` | このリポジトリ由来のインストール済みスキルを更新し、必要な新規スキルを取得する |
+| `capy-write-handoff` | 現在の作業を別のプロジェクトやセッションに引き継ぐための、貼り付け可能な Markdown を作成する |
 | `capy-collaborate-step-by-step` | 必要な時点で手動操作を依頼し、結果を検証してから自律作業を再開する |
 | `capy-map-work-dependencies` | 直近の会話から未完了作業の依存関係を調べ、着手順序と並行できる作業を固定形式の図表で整理する |
 | `capy-git-start-clean` | ローカル作業を保全しながら、作業開始前のGitリポジトリを最新かつcleanな状態にする |
